@@ -3,7 +3,7 @@
  * Plugin Name: ChurchTools Integration Suite – Posts Sync Addon
  * Plugin URI: https://github.com/FEGAschaffenburg/churchtools-suite/tree/main/addons/churchtools-suite-posts-sync
  * Description: Synchronisiert ChurchTools-Posts in WordPress-Posts/Seiten. Benötigt ChurchTools Integration Suite v1.2.0.0+
- * Version: 0.2.0.4
+ * Version: 9.9.9.9
  * Author: FEG Aschaffenburg
  * Author URI: https://www.feg-aschaffenburg.de
  * License: GPL v2 or later
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Define constants
-define( 'CTS_POSTS_SYNC_VERSION', '0.2.0.4' );
+define( 'CTS_POSTS_SYNC_VERSION', '9.9.9.9' );
 define( 'CTS_POSTS_SYNC_PATH', plugin_dir_path( __FILE__ ) );
 define( 'CTS_POSTS_SYNC_URL', plugin_dir_url( __FILE__ ) );
 define( 'CTS_POSTS_SYNC_BASENAME', plugin_basename( __FILE__ ) );
@@ -402,3 +402,8 @@ class ChurchTools_Suite_Posts_Sync {
 
 // Initialize addon on plugins_loaded
 add_action( 'plugins_loaded', [ 'ChurchTools_Suite_Posts_Sync', 'init' ] );
+
+// EOL-Abschieds-Release (v9.9.9.9): Hinweis auf den Oikode-Nachfolger anzeigen
+add_action( 'admin_notices', function () {
+	echo '<div class="notice notice-warning"><p><strong>ChurchTools Suite - Posts-Sync &ndash; End of Life.</strong> Dieses Plugin wird nicht mehr weiterentwickelt und erh&auml;lt keine Updates mehr. Der Nachfolger <a href="https://github.com/Oikode/oikode-ct-suite"><strong>Oikode ChurchTools Integration Suite</strong></a> &uuml;bernimmt alle Funktionen. <a href="https://oikode.de/churchtoolsintegration/doku/migration/">Zur Migrationsanleitung</a></p></div>';
+} );
