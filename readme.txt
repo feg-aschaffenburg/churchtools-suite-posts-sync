@@ -1,3 +1,13 @@
+**********************************************
+* DEPRECATION / VERALTET
+*
+* Dieses Plugin wird nicht mehr weiterentwickelt.
+* Nachfolger: Oikode ChurchTools Integration Suite (Posts-Modul)
+* https://github.com/Oikode/oikode-ct-suite
+* Migrationsanleitung:
+* https://oikode.de/churchtoolsintegration/doku/migration/
+**********************************************
+
 === ChurchTools Suite – Posts Sync ===
 Contributors: FEG Aschaffenburg
 Tags: churchtools, sync, posts, events, integration
